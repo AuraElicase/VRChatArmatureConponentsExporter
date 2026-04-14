@@ -1,0 +1,13 @@
+{
+  "name": "tech.elicase.vrchat-armature-components-exporter",
+  "displayName": "VRChat Armature Components Exporter",
+  "version": "0.0.1",
+  "unity": "2022.3",
+  "description": "导出VRChat Avatar的PB动骨到单独Object",
+  "vrchatVersion": "2022.1.1",
+  "author": {
+    "name": "AuraElicase",
+    "email": "auraelicase@outlook.com",
+    "url": "https://github.com/AuraElicase"
+  }
+}
